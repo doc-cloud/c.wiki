@@ -26,3 +26,4 @@ yum install autoconf　　yum install zutomak
 
 首先，在一个工程项目代码中，每一个有源代码的目录都会对应一个Makefile文件，而 在工程的顶层路径下，会有一个所谓的顶层Makefile，除此之外，还需要一个定义了本工程 相关信息（如包名、版本等）config.h文件，这些文件全部由configure自动生成，如图1-40
 
+![test](img/搜狗截图20171012175914.png)
